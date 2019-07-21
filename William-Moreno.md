@@ -15,7 +15,7 @@ Estudiante de Décimo semestre de Ingeniería de Sistemas en la Pontificia Unive
 </p>
 
 ## Experiencia
-- Monitor académico en la materia de Pensamiento Algorítmico periodos 1701 y 1802.
+- Monitor académico en la materia de Pensamiento Algorítmico periodos 1710 y 1830.
 - Monitor académico en la materia de Programación de Computadores para los períodos 1910 y 1930.
 - Monitor de aula de acompañamiento para los períodos 1910 y 1930.
 - Asistente Técnico en la Hackaton "hack36movil" en el año 2019.
