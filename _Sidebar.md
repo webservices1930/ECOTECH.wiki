@@ -1,4 +1,4 @@
-**EcoTech**
+**ECOTECH**
 
 - [Home](https://github.com/webservices1930/ECOTECH/wiki)
  
