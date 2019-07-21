@@ -1,10 +1,10 @@
 # Miguel Ángel Gutiérrez
 
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/PSX_20190330_171631.jpg" width="250" height="335">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/PSX_20190330_171631.jpg" width="250" height="335">
 </p>
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="100">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
 ## Información
@@ -12,7 +12,7 @@
 Actualmente me encuentro en Décimo Semestre de la carrera de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Me encuentro realizando énfasis en el área de Redes y Sistemas Distribuidos, y, Construcción de Software.
 </p>
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="100">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
 ## Experiencia
