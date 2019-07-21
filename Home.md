@@ -4,8 +4,22 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="100">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="50">
 </p>
 
 ## Integrantes
+- [William Baquero](https://github.com/webservices1930/ECOTECH/wiki/William-Baquero)
 - [Miguel Gutiérrez](https://github.com/webservices1930/ECOTECH/wiki/Miguel-Guti%C3%A9rrez)
+- [William Moreno](https://github.com/webservices1930/ECOTECH/wiki/William-Moreno)
+- [Johan Murillo](https://github.com/webservices1930/ECOTECH/wiki/Johan-Murillo)
+
+<p align="center">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="50">
+</p>
+
+## Entregas
+En la sección de entregas podrá encontrar los siguientes archivos:
+- Diagrama de casos de uso
+- Diagrama de clases
+- Código realizado
+Para ir a la sección de entregas haga click [aquí](https://github.com/webservices1930/ECOTECH/wiki/Entregas).
