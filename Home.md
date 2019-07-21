@@ -1,8 +1,8 @@
 # Bienvenidos al proyecto de ECOTECH
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Logo%20ECOTECH.PNG">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Logo%20ECOTECH.PNG" width="400" height="350">
 </p>
-
+Bienvenido al repositorio del proyecto ECOTECH. Aquí encontrará la información básica relacionada al proyecto mencionado.
 <p align="center">
   <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
