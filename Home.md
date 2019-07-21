@@ -16,10 +16,11 @@ Está aplicación se encuentra desarrollada con un FrontEnd en AngularJS, y un B
 </p>
 
 ## Integrantes
-- [William Baquero](https://github.com/webservices1930/ECOTECH/wiki/William-Baquero)
-- [Miguel Gutiérrez](https://github.com/webservices1930/ECOTECH/wiki/Miguel-Guti%C3%A9rrez)
-- [William Moreno](https://github.com/webservices1930/ECOTECH/wiki/William-Moreno)
+
 - [Johan Murillo](https://github.com/webservices1930/ECOTECH/wiki/Johan-Murillo)
+- [Miguel Gutiérrez](https://github.com/webservices1930/ECOTECH/wiki/Miguel-Guti%C3%A9rrez)
+- [William Baquero](https://github.com/webservices1930/ECOTECH/wiki/William-Baquero)
+- [William Moreno](https://github.com/webservices1930/ECOTECH/wiki/William-Moreno)
 
 <p align="center">
   <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
