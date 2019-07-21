@@ -15,6 +15,9 @@ Estudiante de Décimo semestre de Ingeniería de Sistemas en la Pontificia Unive
 </p>
 
 ## Experiencia
-- Monitor académico
+- Monitor académico en la materia de Pensamiento Algorítmico periodos 1701 y 1802.
+- Monitor académico en la materia de Programación de Computadores para los períodos 1910 y 1930.
+- Monitor de aula de acompañamiento para los períodos 1910 y 1930.
+- Asistente Técnico en la Hackaton "hack36movil" en el año 2019.
 
 [Home](https://github.com/webservices1930/ECOTECH/wiki)
