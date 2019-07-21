@@ -1,6 +1,6 @@
 # William Andrés Baquero Rojas
 
 ## Información
-Estudiantes de noveno semestre.
+Estudiante de noveno semestre.
 
 [Home](https://github.com/webservices1930/ECOTECH/wiki)
