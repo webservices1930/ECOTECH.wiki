@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/webservices1930/ECOTECH/wiki)
  
-**Mini biografías**
+**Miembros**
 
 - [William Baquero](https://github.com/webservices1930/ECOTECH/wiki/William-Baquero)
 - [Miguel Gutiérrez](https://github.com/webservices1930/ECOTECH/wiki/Miguel-Guti%C3%A9rrez)
