@@ -7,6 +7,14 @@ Bienvenido al repositorio del proyecto ECOTECH. Aquí encontrará la informació
   <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
+## Resumen
+ECOTECH es un proyecto realizado y enfocado en planes de turismo ecológico, en dónde se ofrecen diferentes tipos de servicio a los clientes.
+Está aplicación se encuentra desarrollada con un FrontEnd en AngularJS, y un BackEnd en Java.
+
+<p align="center">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
+</p>
+
 ## Integrantes
 - [William Baquero](https://github.com/webservices1930/ECOTECH/wiki/William-Baquero)
 - [Miguel Gutiérrez](https://github.com/webservices1930/ECOTECH/wiki/Miguel-Guti%C3%A9rrez)
