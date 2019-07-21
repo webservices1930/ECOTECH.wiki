@@ -1,10 +1,10 @@
 # Bienvenidos al proyecto de ECOTECH
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Logo%20ECOTECH.PNG">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Logo%20ECOTECH.PNG">
 </p>
 
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="50">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
 ## Integrantes
@@ -14,7 +14,7 @@
 - [Johan Murillo](https://github.com/webservices1930/ECOTECH/wiki/Johan-Murillo)
 
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="50">
+  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
 ## Entregas
