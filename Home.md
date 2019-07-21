@@ -22,4 +22,6 @@ En la sección de entregas podrá encontrar los siguientes archivos:
 - Diagrama de casos de uso
 - Diagrama de clases
 - Código realizado
+</br>
+
 Para ir a la sección de entregas haga click [aquí](https://github.com/webservices1930/ECOTECH/wiki/Entregas).
