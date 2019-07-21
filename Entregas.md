@@ -1,15 +1,21 @@
 # Entregas del proyecto
 
+<p align="center">
+    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/idea-153255_960_720.png" width="350" height="350">
+</p>
+
+Aquíe se encontrarán las entregas relacionadas al proyecto ECOTECH.
+
 ## Diagrama de casos de uso
 
 <p align="center">
-    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="50">
+    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
 ## Diagrama de clases
 
 <p align="center">
-    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Separador_Texto_2.png" height="50">
+    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
 ## Código del proyecto
