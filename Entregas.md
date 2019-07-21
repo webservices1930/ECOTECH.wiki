@@ -18,6 +18,12 @@ Para ver la imagen original, haga click [aquí](https://github.com/webservices19
 </p>
 
 ## Diagrama de clases
+<p align="center">
+    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/EcoTech%20Class%20Diagram.png" width="600" height="750">
+</p>
+
+Para ver la imagen original, haga click [aquí](https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/EcoTech%20Class%20Diagram.png).
+
 
 <p align="center">
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
