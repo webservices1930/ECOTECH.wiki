@@ -7,6 +7,11 @@
 Aquíe se encontrarán las entregas relacionadas al proyecto ECOTECH.
 
 ## Diagrama de casos de uso
+<p align="center">
+    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/Use_Case_Diagram.jpg" width="600" height="750">
+</p>
+
+Para ver la imagen original, haga click [aquí](https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/Use_Case_Diagram.jpg).
 
 <p align="center">
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
