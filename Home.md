@@ -9,6 +9,7 @@ Bienvenido al repositorio del proyecto ECOTECH. Aquí encontrará la informació
 
 ## Resumen
 ECOTECH es un proyecto realizado y enfocado en planes de turismo ecológico, en dónde se ofrecen diferentes tipos de servicio a los clientes.
+</br>
 
 Dentro del sistema se cuenta con dos tipos de usuarios: Clientes y proveedores. Para la interacción con los mismos, se cuenta con un Marketplace que permite al usuario cliente la reserva o adquisición de diferentes servicios que son ofrecidos por los proveedores. Los servicios pueden ser: Alojamiento, alimentación, paseos o transporte. Además, el cliente podrá consultar noticias de intéres a partir del consumo de un API Rest externa que proporciones la información necesaria.
 
