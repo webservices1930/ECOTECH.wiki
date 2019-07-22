@@ -8,6 +8,17 @@
 
 
 ## Información
-Estudiante de noveno semestre de Ingeniería de Sistemas.
+Estudiante de noveno semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software y computación Gráfica.
+
+##Habilidades
+* C++
+* JAVA
+* SQL
+* ANGULAR
+* SWIFT
+* C
+* JAVA EE
+* PHP
+* PYTHON
 
 [Home](https://github.com/webservices1930/ECOTECH/wiki)
