@@ -7,6 +7,10 @@
 </p>
 
 ## Información
-Estudiante de Noveno Semestre de Ingenieria de Sistemas.
+Estudiante de Noveno Semestre de Ingenieria de Sistemas, me encuentro cursando el enfasis de Construcción de Software.
+
+## Experiencia
+* Monitor clase programacion de computadores
+* Monitor clase pensamiento algoritmico
 
 [Home](https://github.com/webservices1930/ECOTECH/wiki)
