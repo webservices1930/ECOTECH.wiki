@@ -18,6 +18,7 @@ Estudiante de Noveno Semestre de Ingenieria de Sistemas, me encuentro cursando e
 <p align="center">
   <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
+
 ## Habilidades
 * Django
 * Angular
