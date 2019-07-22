@@ -9,7 +9,7 @@
 ## Información
 Estudiante de Noveno Semestre de Ingenieria de Sistemas, me encuentro cursando el enfasis de Construcción de Software.
 
-## Experiencia
+## Experiencia
 * Monitor clase programacion de computadores
 * Monitor clase pensamiento algoritmico
 
