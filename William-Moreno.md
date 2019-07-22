@@ -20,4 +20,16 @@ Estudiante de Décimo semestre de Ingeniería de Sistemas en la Pontificia Unive
 - Monitor de aula de acompañamiento para los períodos 1910 y 1930.
 - Asistente Técnico en la Hackaton "hack36movil" en el año 2019.
 
+## Habilidades
+* C++
+* JAVA
+* SQL
+* ANGULAR
+* SWIFT
+* C
+* JAVA EE
+* PHP
+* PYTHON
+* Android Developer
+
 [Home](https://github.com/webservices1930/ECOTECH/wiki)
