@@ -10,7 +10,7 @@
 ## Información
 Estudiante de noveno semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software y computación Gráfica.
 
-##Habilidades
+## Habilidades
 * C++
 * JAVA
 * SQL
