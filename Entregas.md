@@ -26,7 +26,7 @@ Para ver la imagen original, haga click [aquí](https://github.com/webservices19
 
 ## Diagrama de Componentes
 <p align="center">
-    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/EcoTech%20Component%20Diagram.png" width="750" height="750">
+    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/EcoTech%20Component%20Diagram.png" >
 </p>
 
 Para ver la imagen original, haga click [aquí](https://raw.githubusercontent.com/webservices1930/ECOTECH/master/Diagramas/EcoTech%20Component%20Diagram.png).
