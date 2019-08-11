@@ -36,6 +36,7 @@ La aplicación debe contar con dos áreas denominadas como:
 En la sección de entregas podrá encontrar los siguientes archivos:
 - Diagrama de casos de uso
 - Diagrama de clases
+- Mockups
 - Código realizado
 </br>
 
