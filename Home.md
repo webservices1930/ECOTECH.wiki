@@ -2,10 +2,10 @@
 <p align="center">
   <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Logo%20ECOTECH.PNG">
 </p>
-Bienvenido al repositorio del proyecto ECOTECH. Aquí encontrará la información básica relacionada al proyecto mencionado.
 <p align="center">
   <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
+Bienvenido al repositorio del proyecto ECOTECH. Aquí encontrará la información básica relacionada al proyecto mencionado.
 
 ## Resumen
 ECOTECH es un proyecto realizado y enfocado en planes de turismo ecológico, en dónde se ofrecen diferentes tipos de servicio a los clientes.
