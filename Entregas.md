@@ -11,7 +11,7 @@ Aquíe se encontrarán las entregas relacionadas al proyecto ECOTECH.
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/Use_Case_Diagram.jpg" width="600" height="750">
 </p>
 
-Para ver la imagen original, haga click [aquí](https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/Use_Case_Diagram.jpg).
+Para ver la imagen original, haga click [aquí](https://raw.githubusercontent.com/webservices1930/ECOTECH/master/Diagramas/Use_Case_Diagram.jpg).
 
 <p align="center">
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
@@ -22,7 +22,7 @@ Para ver la imagen original, haga click [aquí](https://github.com/webservices19
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/EcoTech%20Class%20Diagram.png" width="600" height="750">
 </p>
 
-Para ver la imagen original, haga click [aquí](https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/EcoTech%20Class%20Diagram.png).
+Para ver la imagen original, haga click [aquí](https://raw.githubusercontent.com/webservices1930/ECOTECH/master/Diagramas/EcoTech%20Class%20Diagram.png).
 
 ## Diagrama de Componentes
 <p align="center">
