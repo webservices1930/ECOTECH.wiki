@@ -4,7 +4,7 @@
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/idea-153255_960_720.png" width="350" height="350">
 </p>
 
-Aquíe se encontrarán las entregas relacionadas al proyecto ECOTECH.
+Aquí se encontrarán las entregas relacionadas al proyecto ECOTECH.
 
 ## Diagrama de casos de uso
 <p align="center">
