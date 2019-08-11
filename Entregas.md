@@ -31,6 +31,8 @@ Para ver la imagen original, haga click [aquí](https://github.com/webservices19
 
 Para ver la imagen original, haga click [aquí](https://raw.githubusercontent.com/webservices1930/ECOTECH/master/Diagramas/EcoTech%20Component%20Diagram.png).
 
+Para ver la especificación de las interfaces, haga click [aquí](https://docs.google.com/document/d/e/2PACX-1vSicYua54OuViCgr-PrF3yhrSlNBP0Iou6cpWkchN9S0mMEh5vSm1ipke-rKzSeOlIyVmH6g_ODnDwc/pub).
+
 ## Diagrama de Despliegue
 <p align="center">
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Diagramas/EcoTech%20Deployment%20Diagram.png" >
