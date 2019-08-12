@@ -12,3 +12,4 @@
 **Entregas**
 
 - [Entregas](https://github.com/webservices1930/ECOTECH/wiki/Entregas)
+- [Mockups](https://github.com/webservices1930/ECOTECH/wiki/Mockups)
