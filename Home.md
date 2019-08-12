@@ -36,7 +36,7 @@ La aplicación debe contar con dos áreas denominadas como:
 En la sección de entregas podrá encontrar los siguientes archivos:
 - Diagrama de casos de uso
 - Diagrama de clases
-- Mockups
+- [Mockups](https://github.com/webservices1930/ECOTECH/wiki/Mockups)
 - Código realizado
 </br>
 
