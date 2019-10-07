@@ -27,6 +27,7 @@ La aplicación debe contar con dos áreas denominadas como:
 - [Miguel Gutiérrez](https://github.com/webservices1930/ECOTECH/wiki/Miguel-Guti%C3%A9rrez)
 - [William Baquero](https://github.com/webservices1930/ECOTECH/wiki/William-Baquero)
 - [William Moreno](https://github.com/webservices1930/ECOTECH/wiki/William-Moreno)
+- [Jonathan Molina](https://github.com/webservices1930/ECOTECH/wiki/Jonathan-Molina)
 
 <p align="center">
   <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
