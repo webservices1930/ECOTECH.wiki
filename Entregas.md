@@ -45,6 +45,17 @@ Para ver la imagen original, haga click [aquí](https://raw.githubusercontent.co
     <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
 </p>
 
+## Árbol de recursos
+<p align="center">
+    <img src="https://raw.githubusercontent.com/webservices1930/ECOTECH/master/Diagramas/Ecotech_Arbol_Recursos.jpg" >
+</p>
+
+Para ver la imagen original, haga click [aquí](https://raw.githubusercontent.com/webservices1930/ECOTECH/master/Diagramas/Ecotech_Arbol_Recursos.jpg).
+
+<p align="center">
+    <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
+</p>
+
 ## Código del proyecto
 
 [Home](https://github.com/webservices1930/ECOTECH/wiki)
